@@ -1,2 +1,2 @@
-rootProject.name = "POS_Taqueria"
+rootProject.name = "POS_Taqueria_El_Muneco"
 include ':app'
